@@ -11,6 +11,8 @@ background = transform.scale(image.load("map.jpg"), (900, 700))
 
 cords = [[420,600],[520,600],[320,600],[420,60],[320,350],[520,350],[220,500],[700,450],[200,130],[120,150],[630,180],[790,230],[790,300]]
 
+#Класы и тд типо пон да
+
 class Wall(sprite.Sprite):
     def __init__(self,size_x, size_y, pos_x, pos_y,color_red,color_green,color_blue):
         super().__init__()
@@ -50,7 +52,7 @@ class Enemy(GameSprite):
     def stop(self):
         self.active = False
 
-
+#Стены,игрок,враг и двери
 
 player = GameSprite('player.FNAF.png', 40, 40, 420, 600, 1)
 freddy = Enemy('freddy.png', 40, 40, 415, 80, 1)
@@ -71,6 +73,8 @@ enemy.add(freddy)
 
 
 gameover = False
+
+#Это чтобы игра робила
 
 clock = time.Clock()
 while True:
